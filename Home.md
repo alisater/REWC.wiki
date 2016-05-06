@@ -5,17 +5,10 @@ import time
 from Adafruit_CharLCD import Adafruit_CharLCD
 # def __init__(self, pin_rs=37, pin_e=35, pins_db=[33, 31, 29, 23], GPIO=None):
 # all pin of lcd screen 16x2 are connected to the gpio (37, 35, 33, 31, 29, 23)
-
-from subprocess import *
-from time import sleep, strftime
-import RPi.GPIO as GPIO
-
-
-GPIO.setmode(GPIO.BOARD)
-
-
-
-
+from subprocess import *    
+from time import sleep, strftime   
+import RPi.GPIO as GPIO   
+GPIO.setmode(GPIO.BOARD)    
 GPIO.setwarnings(False)
 GPIO.setup(3, GPIO.IN)  # push button 1
 GPIO.setup(5, GPIO.IN)  # push button 2
